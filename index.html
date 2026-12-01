@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Diego Medina — Estudiante y desarrollador de software</title>
+    <meta
+      name="description"
+      content="Diego Medina, estudiante y desarrollador de software en Formosa, Argentina. Proyectos: REPAN, Red de Empleo Joven Formosa y Pesca Formosa."
+    />
+    <meta name="author" content="Diego Medina" />
+    <meta name="theme-color" content="#070d18" />
+    <meta name="robots" content="index,follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:title" content="Diego Medina — Estudiante y desarrollador de software" />
+    <meta
+      property="og:description"
+      content="Landing profesional: ¿quién es Diego Medina? Proyectos y tecnologías, desde Formosa, Argentina."
+    />
+    <meta property="og:image" content="assets/og-image.png" />
+    <meta property="og:image:alt" content="Diego Medina — Estudiante y desarrollador de software" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Diego Medina — Estudiante y desarrollador de software" />
+    <meta
+      name="twitter:description"
+      content="Estudiante y desarrollador de software en Formosa, Argentina."
+    />
+    <meta name="twitter:image" content="assets/og-image.png" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <script>
+      (function () {
+        try {
+          var key = "diego-medina-theme";
+          var saved = localStorage.getItem(key);
+          var theme =
+            saved === "light" || saved === "dark"
+              ? saved
+              : window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Diego Medina",
+        "jobTitle": "Estudiante y desarrollador de software",
+        "description": "Estudiante de Desarrollo de Software en Formosa, Argentina. Interesado en programación, bases de datos, aplicaciones móviles e inteligencia artificial.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Formosa",
+          "addressCountry": "AR"
+        },
+        "sameAs": ["https://github.com/diegoarmamdomedina-design"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio-header">
+      <div class="header-inner">
+        <a class="logo" href="#inicio" aria-label="Diego Medina — inicio">DM.</a>
+
+        <nav class="site-nav" id="nav-principal" aria-label="Principal">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#curriculum">CV</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-pressed="true"
+            aria-label="Cambiar a tema claro"
+          >
+            <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" />
+              </svg>
+            </span>
+            <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
+              </svg>
+            </span>
+            <span class="visually-hidden" data-theme-label>Tema oscuro activo</span>
+          </button>
+
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-controls="nav-principal"
+            aria-expanded="false"
+            aria-label="Abrir menú"
+          >
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+            <span class="nav-toggle__bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="titulo-principal">
+        <div class="hero__copy">
+          <p class="eyebrow">Estudiante y desarrollador de software</p>
+          <h1 id="titulo-principal">Hola, soy Diego Medina.</h1>
+          <p class="lead">
+            Desarrollo soluciones tecnológicas orientadas a resolver problemas reales.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn-primary" href="#proyectos">Mis proyectos</a>
+            <a class="btn btn-ghost" href="#contacto">Contacto</a>
+          </div>
+          <p class="hero__meta">
+            <span class="meta-chip" aria-label="Ubicación">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z" />
+                <circle cx="12" cy="10" r="2.5" />
+              </svg>
+              Formosa, Argentina
+            </span>
+          </p>
+        </div>
+
+        <figure class="portrait">
+          <div class="portrait__frame">
+            <img
+              src="assets/photo-placeholder.svg"
+              width="400"
+              height="480"
+              alt="[COMPLETAR: fotografía de Diego Medina]"
+            />
+            <span class="portrait__badge">[COMPLETAR: fotografía]</span>
+          </div>
+        </figure>
+      </section>
+
+      <section class="section" id="sobre-mi" aria-labelledby="titulo-sobre-mi">
+        <div class="section__head">
+          <p class="section-kicker">Perfil</p>
+          <h2 id="titulo-sobre-mi">Sobre mí</h2>
+        </div>
+        <p class="prose">
+          Estudiante de Desarrollo de Software en Formosa, Argentina. Interesado en
+          programación, bases de datos, aplicaciones móviles e inteligencia artificial.
+        </p>
+      </section>
+
+      <section class="section" id="formacion" aria-labelledby="titulo-formacion">
+        <div class="section__head">
+          <p class="section-kicker">Estudios</p>
+          <h2 id="titulo-formacion">Formación académica</h2>
+        </div>
+        <article class="info-card">
+          <h3>Desarrollo de Software</h3>
+          <p>Estudiante en Formosa, Argentina.</p>
+          <ul class="placeholder-list">
+            <li><span class="tag tag-placeholder">[COMPLETAR: institución]</span></li>
+            <li><span class="tag tag-placeholder">[COMPLETAR: año de inicio y estado de la carrera]</span></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" id="conocimientos" aria-labelledby="titulo-conocimientos">
+        <div class="section__head">
+          <p class="section-kicker">Stack</p>
+          <h2 id="titulo-conocimientos">Conocimientos técnicos</h2>
+        </div>
+        <div class="tech-groups">
+          <div>
+            <h3 class="tech-label">Tecnologías con las que trabajo</h3>
+            <ul class="pills" aria-label="Tecnologías">
+              <li>C#</li>
+              <li>.NET</li>
+              <li>MAUI</li>
+              <li>SQL Server</li>
+              <li>SQLite</li>
+              <li>GitHub</li>
+              <li>ASP.NET Core</li>
+              <li>API REST</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="tech-label">Tecnologías de este sitio</h3>
+            <p class="tech-note">
+              Usadas para publicar esta landing. No las presento como experiencia profesional extra.
+            </p>
+            <ul class="pills pills-muted" aria-label="Stack de este sitio">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Git</li>
+              <li>Vercel</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="habilidades" aria-labelledby="titulo-habilidades">
+        <div class="section__head">
+          <p class="section-kicker">Perfil personal</p>
+          <h2 id="titulo-habilidades">Habilidades personales</h2>
+        </div>
+        <p class="prose">
+          Completá esta lista con habilidades reales. No se inventaron competencias.
+        </p>
+        <ul class="pills" aria-label="Habilidades personales por completar">
+          <li class="tag-placeholder">[COMPLETAR: habilidad 1]</li>
+          <li class="tag-placeholder">[COMPLETAR: habilidad 2]</li>
+          <li class="tag-placeholder">[COMPLETAR: habilidad 3]</li>
+          <li class="tag-placeholder">[COMPLETAR: habilidad 4]</li>
+        </ul>
+      </section>
+
+      <section class="section" id="proyectos" aria-labelledby="titulo-proyectos">
+        <div class="section__head">
+          <p class="section-kicker">Trabajo</p>
+          <h2 id="titulo-proyectos">Proyectos</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-accent="gold">
+            <div class="project-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                <path d="M6 22c2-6 5-10 10-10s8 4 10 10" stroke="currentColor" stroke-width="1.8" />
+                <path d="M8 22h16v2.5a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2V22z" fill="currentColor" opacity=".9" />
+                <path d="M12 12c0-3 2.2-5 4-5s4 2 4 5" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <h3>REPAN</h3>
+            <p>Comercialización de productos de panadería.</p>
+            <div class="project-card__footer">
+              <div class="project-card__actions">
+                <a
+                  class="btn btn-small"
+                  href="https://github.com/diegoarmamdomedina-design/REPAN"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repositorio en GitHub</a
+                >
+                <a
+                  class="btn btn-small btn-ghost"
+                  href="https://diegoarmamdomedina-design.github.io/repan-presentacion/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Presentación</a
+                >
+                <a
+                  class="btn btn-small btn-ghost is-placeholder"
+                  href="#"
+                  aria-disabled="true"
+                  >[COMPLETAR: demo]</a
+                >
+              </div>
+              <p class="project-card__note">
+                La presentación es material académico público, no un trabajo extra.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="violet">
+            <div class="project-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="6" y="12" width="20" height="14" rx="2" />
+                <path d="M12 12V9a4 4 0 0 1 8 0v3" />
+              </svg>
+            </div>
+            <h3>Red de Empleo Joven Formosa</h3>
+            <p>Inserción laboral de egresados técnicos.</p>
+            <div class="project-card__footer">
+              <div class="project-card__actions">
+                <a
+                  class="btn btn-small"
+                  href="https://github.com/diegoarmamdomedina-design/RedDeEmpleoJovenFormosa"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repositorio en GitHub</a
+                >
+                <a
+                  class="btn btn-small btn-ghost"
+                  href="https://diegoarmamdomedina-design.github.io/RedEmpleoJovenFormosa-Presentacion/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Presentación</a
+                >
+                <a
+                  class="btn btn-small btn-ghost is-placeholder"
+                  href="#"
+                  aria-disabled="true"
+                  >[COMPLETAR: demo]</a
+                >
+              </div>
+              <p class="project-card__note">
+                La presentación es material académico público, no un trabajo extra.
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card" data-accent="mint">
+            <div class="project-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M5 16c8-8 14-4 22-1-3 6-9 9-16 8-2 0-4-1-6-3z" />
+                <path d="M9 18c2 1 4 1.2 6 .6" />
+                <circle cx="23" cy="14.5" r="1.1" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <h3>Pesca Formosa</h3>
+            <p>Pesca, naturaleza y turismo.</p>
+            <div class="project-card__footer">
+              <div class="project-card__actions">
+                <a
+                  class="btn btn-small"
+                  href="https://github.com/diegoarmamdomedina-design/App-Pesca-Formosa-"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                  >Repositorio en GitHub</a
+                >
+                <a
+                  class="btn btn-small btn-ghost is-placeholder"
+                  href="#"
+                  aria-disabled="true"
+                  >[COMPLETAR: demo]</a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="objetivos" aria-labelledby="titulo-objetivos">
+        <div class="section__head">
+          <p class="section-kicker">Dirección</p>
+          <h2 id="titulo-objetivos">Objetivos profesionales</h2>
+        </div>
+        <p class="prose">
+          Objetivos a nivel estudiante. Completalos con metas reales, no con logros inventados.
+        </p>
+        <ul class="objective-list">
+          <li>[COMPLETAR: primera experiencia laboral, prácticas o proyecto que querés encarar]</li>
+          <li>[COMPLETAR: tecnologías o temas que querés profundizar]</li>
+          <li>[COMPLETAR: tipo de problemas reales que te interesa resolver]</li>
+        </ul>
+      </section>
+
+      <section class="section" id="curriculum" aria-labelledby="titulo-cv">
+        <div class="section__head">
+          <p class="section-kicker">Documentos</p>
+          <h2 id="titulo-cv">Currículum</h2>
+        </div>
+        <div class="cv-panel">
+          <p>
+            Descargá una copia del CV. El archivo actual es un marcador: reemplazalo por el PDF real.
+          </p>
+          <a class="btn btn-primary" href="cv/CV-Diego-Medina.pdf" download>
+            Descargar CV
+          </a>
+          <p class="placeholder-inline">[COMPLETAR: reemplazar <code>cv/CV-Diego-Medina.pdf</code> por el currículum real]</p>
+        </div>
+      </section>
+
+      <section class="section" id="contacto" aria-labelledby="titulo-contacto">
+        <div class="section__head">
+          <p class="section-kicker">Conversemos</p>
+          <h2 id="titulo-contacto">Contacto</h2>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <a
+              class="contact-item"
+              href="https://github.com/diegoarmamdomedina-design"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path
+                    d="M12 .5A11.5 11.5 0 0 0 .5 12.4c0 5.26 3.41 9.72 8.14 11.29.6.1.82-.26.82-.58v-2.17c-3.31.73-4-1.44-4-1.44-.54-1.38-1.33-1.75-1.33-1.75-1.09-.75.08-.74.08-.74 1.2.09 1.84 1.26 1.84 1.26 1.07 1.85 2.8 1.32 3.48 1.01.1-.8.42-1.32.76-1.62-2.64-.31-5.42-1.34-5.42-5.98 0-1.32.46-2.4 1.24-3.24-.13-.31-.54-1.56.12-3.25 0 0 1.01-.33 3.3 1.23a11.4 11.4 0 0 1 6 0c2.28-1.56 3.29-1.23 3.29-1.23.67 1.69.26 2.94.13 3.25.77.84 1.23 1.92 1.23 3.24 0 4.65-2.79 5.66-5.45 5.96.43.38.81 1.12.81 2.26v3.35c0 .32.22.69.83.57A11.5 11.5 0 0 0 23.5 12.4 11.5 11.5 0 0 0 12 .5z"
+                  />
+                </svg>
+              </span>
+              <span>
+                <strong>GitHub</strong>
+                <span class="contact-item__detail">diegoarmamdomedina-design</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-item is-placeholder" href="#" aria-disabled="true">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path
+                    d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.59 0 4.26 2.36 4.26 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0z"
+                  />
+                </svg>
+              </span>
+              <span>
+                <strong>LinkedIn</strong>
+                <span class="contact-item__detail">[COMPLETAR: URL de LinkedIn]</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-item is-placeholder" href="#" aria-disabled="true">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m4 7 8 6 8-6" />
+                </svg>
+              </span>
+              <span>
+                <strong>Correo</strong>
+                <span class="contact-item__detail">[COMPLETAR: correo electrónico]</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-item is-placeholder" href="#" aria-disabled="true">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6.5 3.8 9 6.2a1.5 1.5 0 0 1 0 2.1L7.8 9.5c.8 2.2 2.5 3.9 4.7 4.7l1.2-1.2a1.5 1.5 0 0 1 2.1 0l2.4 2.5a1.5 1.5 0 0 1 0 2.1l-1.4 1.4c-.7.7-1.8 1-2.8.6C9.3 17.6 6.4 14.7 4.4 10.4c-.4-1-.1-2.1.6-2.8L6.4 6.2a1.5 1.5 0 0 1 .1-2.4z" />
+                </svg>
+              </span>
+              <span>
+                <strong>Teléfono</strong>
+                <span class="contact-item__detail">[COMPLETAR: teléfono]</span>
+              </span>
+            </a>
+          </li>
+          <li>
+            <p class="contact-item contact-item--static">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+              <span>
+                <strong>Ubicación</strong>
+                <span class="contact-item__detail">Formosa, Argentina</span>
+              </span>
+            </p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Diego Medina</p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

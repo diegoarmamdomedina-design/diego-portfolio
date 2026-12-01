@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Agregá Sitemap cuando el sitio tenga un dominio público en Vercel.
