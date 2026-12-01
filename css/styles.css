@@ -579,6 +579,43 @@ h3 {
   color: var(--text-muted);
 }
 
+/* QR de la presentación (tarjeta de Pesca Formosa): módulos oscuros sobre
+   blanco en los dos temas, para que se lea desde el celular. */
+.project-card__qr {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0.85rem 0 0.6rem;
+  padding: 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--surface-2);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.project-card__qr:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  color: var(--text);
+}
+
+.project-card__qr:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+
+.project-card__qr img {
+  flex: none;
+  width: 7rem;
+  height: 7rem;
+  border-radius: 0.5rem;
+  background: #ffffff;
+}
+
 .objective-list {
   margin: 0;
   padding: 0;

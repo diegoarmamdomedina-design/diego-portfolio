@@ -59,7 +59,7 @@ Perfil: [https://github.com/diegoarmamdomedina-design](https://github.com/diegoa
 | --- | --- | --- |
 | REPAN | [github.com/.../REPAN](https://github.com/diegoarmamdomedina-design/REPAN) | [Presentación](https://diegoarmamdomedina-design.github.io/repan-presentacion/) |
 | Red de Empleo Joven Formosa | [github.com/.../RedDeEmpleoJovenFormosa](https://github.com/diegoarmamdomedina-design/RedDeEmpleoJovenFormosa) | [Presentación](https://diegoarmamdomedina-design.github.io/RedEmpleoJovenFormosa-Presentacion/) |
-| Pesca Formosa | [github.com/.../App-Pesca-Formosa-](https://github.com/diegoarmamdomedina-design/App-Pesca-Formosa-) | — |
+| Pesca Formosa | [github.com/.../App-Pesca-Formosa-](https://github.com/diegoarmamdomedina-design/App-Pesca-Formosa-) | [Presentación](https://diegoarmamdomedina-design.github.io/pesca-formosa-presentacion/) |
 
 **Importante:** REPAN, RedDeEmpleoJovenFormosa y App-Pesca-Formosa- están **privados**. Quien visite la landing verá un 404 de GitHub hasta que los pases a públicos (Settings → Change repository visibility → Public).
 
