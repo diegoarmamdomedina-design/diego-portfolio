@@ -3,7 +3,8 @@
 Identidad visual de la landing personal. Los valores de color se inspiran en una paleta profesional (rojo/naranja en claro; plata, negro y blanco en oscuro, al modo Ultra Instinto). **No es una identidad de anime, fandom ni videojuego:** no hay llamas, rayos, neón, esferas, kanji ni iconografía de Dragon Ball. El hover usa un resplandor CSS discreto (Ki en claro, Ultra Instinto en oscuro).
 
 Sitio: `C:\Users\diego\Documents\DiegoPortfolio`  
-Vista local: http://127.0.0.1:8080/
+Vista local: http://127.0.0.1:8080/  
+Producción: https://diego-portfolio-one-rho.vercel.app/
 
 ## Tipografía
 
