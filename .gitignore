@@ -1,9 +1,17 @@
 .DS_Store
 Thumbs.db
+desktop.ini
 .vercel
 .env
 .env.*
+!.env.example
 *.log
 .idea/
 .vscode/
 node_modules/
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+.local/

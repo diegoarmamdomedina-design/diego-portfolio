@@ -1,0 +1,14 @@
+.git
+.vercel
+.env
+.env.*
+*.log
+.idea
+.vscode
+Thumbs.db
+.DS_Store
+desktop.ini
+cv/generar.py
+*.pem
+*.key
+secrets

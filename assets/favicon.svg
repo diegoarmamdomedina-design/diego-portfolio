@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DM">
-  <rect width="64" height="64" rx="14" fill="#0e1728"/>
-  <text x="32" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#93c5fd">DM.</text>
+  <title>DM</title>
+  <rect width="64" height="64" rx="14" fill="#B91C1C"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M8 16h10.6c6.8 0 11.6 4.4 11.6 11.5S25.4 39 18.6 39H8V16zm8.2 7v9h2.6c2.9 0 4.8-1.7 4.8-4.5S21.7 23 18.8 23h-2.6z"/>
+  <path fill="#FFFFFF" d="M34 16h5.6L46 28.4 52.4 16H58v23h-5.6V26.2L46 38.6 39.6 26.2V39H34V16z"/>
+  <rect x="10" y="52" width="14" height="3" rx="1.5" fill="#F97316"/>
 </svg>

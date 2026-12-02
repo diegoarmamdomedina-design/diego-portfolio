@@ -4,8 +4,6 @@
   var themeToggle = document.getElementById("theme-toggle");
   var navToggle = document.getElementById("nav-toggle");
   var nav = document.getElementById("nav-principal");
-  var toast = document.getElementById("toast");
-  var toastTimer;
 
   function currentTheme() {
     return root.getAttribute("data-theme") === "light" ? "light" : "dark";
@@ -33,7 +31,7 @@
     }
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute("content", isDark ? "#070d18" : "#f3f6fb");
+      meta.setAttribute("content", isDark ? "#0D0D0D" : "#FFFFFF");
     }
   }
 
@@ -77,27 +75,11 @@
     if (window.innerWidth > 760) setNav(false);
   });
 
-  function showToast(message) {
-    if (!toast) return;
-    toast.hidden = false;
-    toast.textContent = message;
-    clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () {
-      toast.hidden = true;
-    }, 3200);
-  }
-
-  document.querySelectorAll(".is-placeholder").forEach(function (el) {
-    el.addEventListener("click", function (event) {
-      event.preventDefault();
-      showToast("Falta completar este dato. Buscá [COMPLETAR] en la página o en el README.");
-    });
-  });
-
   var sectionIds = [
     "inicio",
     "sobre-mi",
     "formacion",
+    "tecnologias",
     "proyectos",
     "curriculum",
     "contacto",
@@ -128,4 +110,29 @@
 
   updateSpy();
   window.addEventListener("scroll", updateSpy, { passive: true });
+
+  function reducedMotion() {
+    return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function bindSpotlight() {
+    var cards = document.querySelectorAll(".project-card");
+    if (!cards.length) return;
+    cards.forEach(function (card) {
+      card.addEventListener(
+        "pointermove",
+        function (event) {
+          if (reducedMotion()) return;
+          var box = card.getBoundingClientRect();
+          var x = ((event.clientX - box.left) / box.width) * 100;
+          var y = ((event.clientY - box.top) / box.height) * 100;
+          card.style.setProperty("--spot-x", x.toFixed(2) + "%");
+          card.style.setProperty("--spot-y", y.toFixed(2) + "%");
+        },
+        { passive: true }
+      );
+    });
+  }
+
+  bindSpotlight();
 })();
